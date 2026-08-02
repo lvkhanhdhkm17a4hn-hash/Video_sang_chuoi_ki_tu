@@ -1,0 +1,8 @@
+opencv-python
+numpy
+paddleocr
+paddlepaddle
+vietocr
+torch
+torchvision
+Pillow
